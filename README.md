@@ -64,5 +64,5 @@ The model achieves near-100% classification accuracy across all three traffic cl
 
 ## 6. Author
 **Hayder Noori Al-Amily**  
-Telecommunications Engineer (MSc, UPB) | Substation Communications & Smart Grid Security  
+Telecommunications Engineer (MSc, UPB.ro) | Substation Communications & Smart Grid Security  
 *Feel free to reach out for research collaborations in Smart Grid Cybersecurity and Critical Infrastructure Protection.*
